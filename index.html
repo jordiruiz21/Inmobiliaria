@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InmoValley</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Tipografias -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto&display=swap"
+    rel="stylesheet">
+  <!-- Favicon -->
+  <link rel="icon" href="Assets/icon logo.svg" type="image/x-icon">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Comfortaa:wght@300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header py-3">
+
+    <div class="container d-flex justify-content-between align-items-center">
+
+      <!--  MOBILE -->
+      <!-- IZQUIERDA MOBILE: hamburguesa -->
+      <div class="header-left-mobile d-flex d-lg-none align-items-center">
+        <button class="btn menu-btn" id="menuToggle">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+
+      <!-- CENTRO: logo -->
+      <!--  MOBILE  -->
+      <div class="header-center text-center mx-auto d-lg-none">
+        <a href="#" class="logo d-inline-block">
+          <img src="Assets/logo_header.svg" alt="InmoValley" class="logo-img">
+        </a>
+      </div>
+
+
+      <!-- DERECHA MOBILE-->
+      <div class="header-right-mobile d-flex d-lg-none align-items-center">
+        <img src="Assets/eng_flag.svg" width="22" class="flag me-2" alt="flag">
+        <img src="Assets/dropdown.svg" class="me-3" alt="dropdown">
+        <img src="Assets/advanced search.svg" width="22" alt="search">
+      </div>
+
+    </div>
+
+
+    <!--  DESKTOP  -->
+    <div class="container d-none d-lg-flex justify-content-between align-items-center header-grid">
+
+      <!-- IZQUIERDA DESKTOP -->
+      <div class="header-left d-flex flex-column">
+        <span class="phone">966 274 206</span>
+        <nav class="nav justify-content-center mt-2">
+          <a href="#" class="nav-link active">INICIO</a>
+          <a href="#" class="nav-link">Propiedades</a>
+          <a href="#" class="nav-link">Vender</a>
+        </nav>
+      </div>
+
+      <!-- CENTRO DESKTOP -->
+      <div class="header-center-desktop d-none d-lg-flex justify-content-center align-items-center">
+        <a href="#" class="logo d-inline-block">
+          <img src="Assets/logo_header.svg" alt="InmoValley" class="logo-img">
+        </a>
+      </div>
+
+
+      <!-- DERECHA DESKTOP -->
+      <div class="header-right d-flex flex-column text-end">
+        <div class="header-top d-flex align-items-center justify-content-end mb-1">
+          <a href="mailto:info@inmovalley.com" class="me-3 text-white mail">info@inmovalley.com</a>
+          <div class="pe-3">
+            <img src="Assets/eng_flag.svg" width="22" class="flag me-2" alt="flag">
+            <img src="Assets/dropdown.svg" alt="dropdown">
+          </div>
+          <a href="#" class="social">
+            <img src="Assets/Grupo 2781.svg" alt="social">
+          </a>
+        </div>
+
+        <div class="header-bottom d-flex align-items-center justify-content-end nav-derecha">
+          <a href="#" class="me-3 text-white">Valora tu propiedad</a>
+          <a href="#" class="me-3 text-white">Contactar</a>
+          <a href="#" class="me-3 text-warning"><img src="Assets/icon_heart_fill.svg" alt=""></a>
+          <a href="#" class="menu-toggle text-white"><img src="Assets/menu.svg" alt=""> Menú</a>
+        </div>
+      </div>
+
+    </div>
+
+  </header>
+
+
+  <!-- MENU OVERLAY 1 -->
+  <div class="menu-overlay"></div>
+
+  <nav class="side-menu">
+    <button class="close-btn">
+      <img src="Assets/Icon feather-plus-circle.svg" alt="Cerrar">
+    </button>
+
+    <ul>
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#">Empresa</a></li>
+      <li><a href="#">Propiedades</a></li>
+      <li><a href="#">Servicios</a></li>
+      <li><a href="#">Vender</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Contactar</a></li>
+    </ul>
+
+    <div class="menu-footer">
+      <div class="heart"><img src="Assets/icon_heart_fill.svg" alt=""></div>
+      <div class="info">
+        <p>966 274 206</p>
+        <p>INFO@INMOVALLEY.COM</p>
+        <p>FACEBOOK</p>
+      </div>
+    </div>
+  </nav>
+  <!--  MENU MOBILE OVERLAY  -->
+  <div class="mobile-menu-overlay"></div>
+
+  <nav id="mobileMenu" class="mobile-menu">
+    <div class="mobile-menu-header d-flex justify-content-between align-items-center px-3 py-3">
+      <button id="closeMenu" class="btn p-0 text-white fs-3">
+        <i class="bi bi-x"></i>
+      </button>
+    </div>
+
+    <ul class="mobile-menu-list">
+      <li class="active"><a class="active" href="#">Inicio</a></li>
+
+      <li><a href="#">Empresa</a></li>
+
+      <li><a href="#">Propiedades</a></li>
+      <li class="fondo-gris"><a href="#">Ver todas las propiedades</a></li>
+      <li class="fondo-gris"><a href="#">Alquiler a largo plazo</a></li>
+      <li class="fondo-gris"><a href="#">Nueva construcción</a></li>
+      <li class="fondo-gris"><a href="#">Venta</a></li>
+      <li><a href="#">Servicios</a></li>
+      <li><a href="#">Vender</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Contactar</a></li>
+
+      <li><img src="Assets/icon_heart_fill.svg" alt=""></li>
+    </ul>
+  </nav>
+
+
+  <!-- HERO -->
+  <section class="hero position-relative">
+    <div class="hero-image-container">
+      <img src="Assets/slider.jpg" alt="Salón moderno" class="hero-bg img-fluid w-100">
+
+      <div class="hero-content container">
+        <h1 class="hero-title">
+          <span class="line1">INMO</span><br>
+          <span class="line2">
+            VALLEY
+            <span class="tagline">Siempre a tu lado</span>
+          </span>
+        </h1>
+      </div>
+    </div>
+  </section>
+  <!-- BUSCADOR -->
+  <section class="search-section py-3">
+    <div class="container">
+
+      <div class="row g-0 search-filters">
+
+        <div class="col-12 col-md estado-field">
+          <select class="form-select">
+            <option selected>Estado</option>
+          </select>
+        </div>
+
+        <div class="col-6 col-md">
+          <select class="form-select">
+            <option selected>Tipo</option>
+          </select>
+        </div>
+
+        <div class="col-6 col-md">
+          <select class="form-select">
+            <option selected>Población</option>
+          </select>
+        </div>
+
+        <div class="col-6 col-md">
+          <select class="form-select">
+            <option selected>Precio hasta</option>
+          </select>
+        </div>
+
+        <div class="col-6 col-md">
+          <select class="form-select">
+            <option selected>Precio desde</option>
+          </select>
+        </div>
+
+        <div class="col-md referencia-field">
+          <select class="form-select">
+            <option selected>Referencia</option>
+          </select>
+        </div>
+
+        <!-- BOTÓN BUSCAR -->
+        <div class="col-12 col-md-auto">
+          <button class="btn btn-search w-100 mt-2 mt-md-0">
+            <img src="Assets/search.svg" alt=""> Buscar
+          </button>
+        </div>
+      </div>
+
+      <!-- BOTONES INFERIORES -->
+      <div class="row mt-3">
+
+
+        <div class="col-12 d-flex flex-wrap buttons-mobile">
+
+          <button class="btn btn-dark flex-fill limpiar-btn mb-2 mb-md-0 me-md-2">
+            <img src="Assets/eraser.svg" alt=""> Limpiar Filtros
+          </button>
+
+          <button class="btn btn-advanced flex-fill avanzada-btn">
+            <img src="Assets/advanced search.svg" alt=""> Búsqueda Avanzada
+          </button>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECTION 3 -->
+  <section class="elige-futuro">
+    <div class="elige-bg" id="elige-bg">
+      <div class="elige-content">
+        <h2 class="elige-titulo">Elige tu futuro</h2>
+        <div class="elige-logo">
+          <img src="Assets/icon logo.svg" alt="">
+        </div>
+        <div class="card-container">
+          <div class="property-card" data-bg="../Assets/banner-01-home.jpg">
+            <div class="top-section">
+              <div class="yellow-box"></div>
+              <h3>Pisos en Elche</h3>
+              <span class="arrow"><img src="Assets/arrow-right.svg" alt=""></span>
+            </div>
+
+            <div class="bottom-section">
+              <div class="gray-box"></div>
+              <p><span class="number">11</span> PROPIEDADES</p>
+            </div>
+          </div>
+
+          <div class="property-card" data-bg="../Assets/image_banner.jpg">
+            <div class="top-section">
+              <div class="yellow-box"></div>
+              <h3>Chalets en Elche</h3>
+              <span class="arrow"><img src="Assets/arrow-right.svg" alt=""></span>
+
+            </div>
+
+            <div class="bottom-section">
+              <div class="gray-box"></div>
+              <p><span class="number">7</span> PROPIEDADES</p>
+            </div>
+          </div>
+
+          <div class="property-card" data-bg="../Assets/banner-03-home.jpg">
+            <div class="top-section">
+              <div class="yellow-box"></div>
+              <h3>Apartamentos en Santa Pola</h3>
+              <span class="arrow"><img src="Assets/arrow-right.svg" alt=""></span>
+
+            </div>
+
+            <div class="bottom-section">
+              <div class="gray-box"></div>
+              <p><span class="number">1</span> PROPIEDADES</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4 -->
+  <div class="imagen-fondo">
+    <section class="propiedad-mes">
+      <div class="propiedad-container">
+        <h2 class="titulo-propiedad">
+          PROPIEDAD <span>Del mes</span>
+        </h2>
+
+        <div class="propiedad-content">
+          <div class="propiedad-imagen">
+            <img src="Assets/property_month.jpg" alt="Propiedad del mes">
+          </div>
+
+          <div class="propiedad-info">
+            <div class="info-top">
+              <span class="ref">REF: P-1182</span>
+              <img class="heart" src="Assets/icon_heart_fill.svg" alt="heart">
+            </div>
+
+            <h3>Piso</h3>
+            <p class="tipo">Venta</p>
+            <p class="ubicacion">Elche · Porcelanosa</p>
+            <p class="detalles">
+              <b>120</b> m² · <b>3</b> Habitaciones · <b>2</b> Baños<br>
+              <b>Piscina</b> · <b>Garaje</b>
+            </p>
+
+            <p class="precio">285.000 €</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section class="vende-propiedad">
+      <div class="vende-container">
+        <div class="vende-info">
+          <div class="vende-logo">
+            <img src="Assets/icon_2.svg" alt="Inmobiliaria IV">
+          </div>
+
+          <h2>
+            VENDE TU PROPIEDAD
+            <span>Con Nosotros</span>
+          </h2>
+
+          <button class="btn-vender">Quiero vender</button>
+        </div>
+
+        <div class="vende-img">
+          <img src="Assets/image_sell.jpg" alt="Personas en reunión">
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- SECTION 6 -->
+  <section class="propiedades">
+    <div class="container">
+      <h2 class="titulo">PROPIEDADES <span>Destacadas</span></h2>
+
+      <div class="grid-propiedades">
+        <article class="propiedad">
+          <div class="propiedad-img">
+            <img src="Assets/property_1.jpg" alt="Propiedad 1">
+            <span class="favorito"><img src="Assets/Icon feather-heart-outline.svg" alt=""></span>
+            <span class="ref">REF: EN-9</span>
+          </div>
+          <div class="propiedad-info">
+            <div class="izq">
+              <h3>Entresuelo</h3>
+              <p class="tipo">Venta</p>
+              <p class="ubicacion">ELCHE · ALTABIX</p>
+              <p class="precio">184.000 €</p>
+            </div>
+            <div class="der">
+              <p class="detalle"><b>103</b> m² · <b>4</b> Hab · <b>2</b> Baños</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="propiedad">
+          <div class="propiedad-img">
+            <img src="Assets/property_2.jpg" alt="Propiedad 2">
+            <span class="favorito"><img src="Assets/Icon feather-heart-outline.svg" alt=""></span> <span
+              class="ref">REF: EN-10</span>
+          </div>
+          <div class="propiedad-info">
+            <div class="izq">
+              <h3>Piso</h3>
+              <p class="tipo">Venta</p>
+              <p class="ubicacion">ELCHE · CENTRO</p>
+              <p class="precio">205.000 €</p>
+
+            </div>
+            <div class="der">
+              <p class="detalle"><b>120</b> m² · <b>3</b> Hab · <b>2</b> Baños</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="propiedad">
+          <div class="propiedad-img">
+            <img src="Assets/property_3.jpg" alt="Propiedad 3">
+            <span class="favorito"><img src="Assets/Icon feather-heart-outline.svg" alt=""></span> <span
+              class="ref">REF: CH-5</span>
+          </div>
+          <div class="propiedad-info">
+            <div class="izq">
+              <h3>Chalet</h3>
+              <p class="tipo">Venta</p>
+              <p class="ubicacion">NOVELDA · CAMPO</p>
+              <p class="precio">365.000 €</p>
+
+            </div>
+            <div class="der">
+              <p class="detalle"><b>280</b> m² · <b>5</b> Hab · <b>3</b> Baños</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="propiedad">
+          <div class="propiedad-img">
+            <img src="Assets/property_4.jpg" alt="Propiedad 4">
+            <span class="favorito"><img src="Assets/Icon feather-heart-outline.svg" alt=""></span> <span
+              class="ref">REF: CH-7</span>
+          </div>
+          <div class="propiedad-info">
+            <div class="izq">
+              <h3>Chalet</h3>
+              <p class="tipo">Venta</p>
+              <p class="ubicacion">ASPE · MAITINO</p>
+              <p class="precio">522.000 €</p>
+
+            </div>
+            <div class="der">
+              <p class="detalle"><b>300</b> m² · <b>4</b> Hab · <b>3</b> Baños</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="ver-propiedades">
+        <span class="texto">Ver todas las propiedades</span>
+        <span class="icono">
+          <img src="Assets/Icon feather-plus-circle.svg" alt="Ver más">
+        </span>
+      </div>
+
+    </div>
+  </section>
+  <!-- SECTION 7 -->
+  <section class="inmobiliaria-section container-fluid p-0">
+    <div class="row g-0 align-items-stretch">
+      <!-- Imagen izquierda más grande -->
+      <div class="col-12 col-md-4 inmo-img">
+        <img src="Assets/property_3.jpg" alt="Oficina Inmovalle" class="img-fluid w-100 h-100 object-fit-cover">
+      </div>
+
+      <!-- Contenido central -->
+      <div class="col-12 col-md-6 inmo-content d-flex flex-column justify-content-center align-items-start ">
+        <div class="inmo-logo mb-3">
+          <img src="Assets/icon_2.svg" alt="Logo Inmovalle" class="img-fluid" style="width:100px;">
+        </div>
+
+        <h2 class="inmo-titulo mb-3">
+          BIENVENIDO A NUESTRA INMOBILIARIA. INMOVALLEY FUE FUNDADA EN ELCHE EN EL AÑO 2005,
+          DEDICADA A LA INTERMEDIACIÓN INMOBILIARIA, CONTANDO SUS COMPONENTES CON MÁS DE VEINTE
+          AÑOS DE EXPERIENCIA EN EL SECTOR INMOBILIARIO.
+        </h2>
+
+        <p class="inmo-texto mb-4">
+          Desde su apertura, con una primera oficina en la C/ Filet de Fora en Elche (Alicante),
+          la empresa se ha volcado en la gestión de compraventas y arrendamientos de inmuebles
+          en Elche y sus alrededores. En estos años, la confianza de nuestros clientes así como
+          la profesionalidad de nuestros asesores ha ido creciendo constantemente.
+        </p>
+
+        <a href="#" class="btn-mas btn">Más sobre nosotros</a>
+      </div>
+
+      <!-- Imagen derecha más estrecha -->
+      <div class="col-12 col-md-2 inmo-img">
+        <img src="Assets/property_4.jpg" alt="Interior moderno" class="img-fluid w-100 h-100 object-fit-cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 8 -->
+  <section class="ultimas-noticias container-fluid p-5">
+    <div class="container">
+      <div class="row ">
+        <!-- Columna izquierda -->
+        <div
+          class="col-12 col-md-4 noticias-intro d-flex flex-column align-items-center justify-content-center text-center">
+          <h2 class="titulo">
+            ÚLTIMAS <br><span>Noticias</span>
+          </h2>
+          <img src="Assets/Icon feather-plus-2-circle.svg" alt="Icono más" class="icono-mas mt-4">
+        </div>
+
+        <!-- Columna central -->
+        <div class="col-12 col-md-4 noticia-card position-relative">
+          <img src="Assets/mews_1.jpg" alt="Noticia 1" class="img-fluid w-100 h-100 object-fit-cover">
+          <div class="overlay position-absolute bottom-0 start-0 end-0 ">
+            <p class="fecha mb-1">27 JUN 2024</p>
+            <h5 class="titulo-noticia">
+              ¿CUÁNTO TE CUESTA PONER TU INMUEBLE A UN PRECIO POR ENCIMA DEL MERCADO?
+              TE LO DECIMOS CON DATOS, NO CON SUPOSICIONES
+            </h5>
+
+          </div>
+        </div>
+
+        <!-- Columna derecha -->
+        <div class="col-12 col-md-4 noticia-card position-relative">
+          <img src="Assets/news_2.jpg" alt="Noticia 2" class="img-fluid w-100 h-100 object-fit-cover">
+          <div class="overlay position-absolute bottom-0 start-0 end-0 ">
+            <p class="fecha mb-1">14 MAY 2025</p>
+            <h5 class="titulo-noticia">
+              CÓMO VENDER TU INMUEBLE SIN INTERMEDIARIOS Y EVITAR LAS LLAMADAS DE AGENCIAS
+            </h5>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 9 -->
+  <section class="parallax-section">
+    <div class="parallax-bg"></div>
+  </section>
+
+  <!-- SECTION 10 -->
+  <section class="contact-section">
+    <div class="container contact-wrapper">
+
+      <!-- TITULO -->
+      <div class="contact-title text-center">
+        <h2 class="title-upper">CONTACTA</h2>
+        <span class="title-con">Con</span>
+        <h2 class="title-lower">NOSOTROS</h2>
+      </div>
+
+      <!-- FORMULARIO -->
+      <form class="contact-form">
+
+        <div class="row">
+          <div class="col-12 mb-4">
+            <label>Tu nombre *</label>
+            <input type="text" class="form-input">
+          </div>
+
+          <div class="col-12 col-md-6 mb-4">
+            <label>Tu teléfono</label>
+            <input type="text" class="form-input">
+          </div>
+
+          <div class="col-12 col-md-6 mb-4">
+            <label>Tu email *</label>
+            <input type="email" class="form-input">
+          </div>
+
+          <div class="col-12 mb-4">
+            <label>Mensaje *</label>
+            <textarea class="form-input textarea"></textarea>
+          </div>
+
+          <!-- CHECKBOX -->
+          <div class="col-12 mb-4">
+            <div class="check-container">
+              <input type="checkbox" id="politica">
+              <label for="politica">
+                Marque la casilla para contactarnos y acepte que su información se use de acuerdo con nuestra política
+                de privacidad.
+                Se agregará automáticamente a nuestra lista de correo, pero puede cancelarla en cualquier momento.
+              </label>
+            </div>
+          </div>
+
+          <!-- BOTÓN -->
+          <div class="col-12 text-center">
+            <button type="submit" class="btn-send">Enviar</button>
+          </div>
+        </div>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- SECTION 11 -->
+  <footer class="footer-section">
+    <div class="container text-center">
+
+      <div class="footer-logo mb-4">
+        <img src="Assets/logo_header.svg" alt="Inmo Valley">
+      </div>
+
+      <p class="footer-phone">966 274 206</p>
+
+      <p class="footer-email">info@inmovalley.com</p>
+
+      <nav class="footer-menu mt-4">
+        <ul class="list-inline">
+          <li class="list-inline-item"><a href="#" class="active">INICIO</a></li>
+          <li class="list-inline-item"><a href="#">Empresa</a></li>
+          <li class="list-inline-item"><a href="#">Propiedades</a></li>
+          <li class="list-inline-item"><a href="#">Servicios</a></li>
+          <li class="list-inline-item"><a href="#">Vender</a></li>
+          <li class="list-inline-item"><a href="#">Blog</a></li>
+          <li class="list-inline-item"><a href="#">Contactar</a></li>
+          <li class="list-inline-item"><a href="#"><img src="Assets/icon_heart_fill.svg" alt=""></a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-social mt-4">
+        <img src="Assets/eng_flag.svg" class="flag" alt="">
+        <a href="#"><img src="Assets/dropdown.svg" alt=""></a>
+        <a href="#"><img src="Assets/Grupo 2781.svg" alt=""></a>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- SECTION 12 -->
+  <div class="subfooter py-4">
+    <div class="container d-flex justify-content-between align-items-center flex-wrap">
+
+      <!-- IZQUIERDA -->
+      <div class="subfooter-left d-flex flex-wrap align-items-center">
+        <span>© 2025 INMOVALLEY ·</span>
+        <a href="#">Nota legal</a>
+        <span class="dot">•</span>
+        <a href="#">Privacidad</a>
+        <span class="dot">•</span>
+        <a href="#">Cookies</a>
+        <span class="dot">•</span>
+        <a href="#">Mapa Web</a>
+      </div>
+
+      <!-- DERECHA -->
+      <div class="subfooter-right mt-2 mt-md-0">
+        <span>Diseño:</span>
+        <a href="#" class="mediaelx">JORDI RUIZ</a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- BOTON FLOTANTE -->
+  <a href="#form-valoracion" class="btn-valorar-propiedad">
+    Valora tu propiedad
+  </a>
+
+  <!-- Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
